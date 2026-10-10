@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2076841557802864640",
+    "conversation_id": "2101048963075871048",
+    "created_at": "2026-09-22T13:11:52.000Z",
+    "display_text_range": [
+      15,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-22T14:11:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2102385393907982815"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2087388539700879360",
+          "start": 0,
+          "username": "LuffyLover911"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2102385393907982815",
+    "in_reply_to_user_id": "2087388539700879360",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2101048963075871048",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LuffyLover911 ♡"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1182,
+        "media_key": "16_2101048941789810688",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HShs4XcXkAAUvAT.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HShs4XcXkAAUvAT.mp4"
+          }
+        ],
+        "width": 884
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2101048941793951744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HShs4XdWwAACvk5.jpg",
+        "width": 1890
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2076841557802864640",
+        "conversation_id": "2101048963075871048",
+        "created_at": "2026-09-22T13:11:52.000Z",
+        "display_text_range": [
+          15,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-22T14:11:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2102385393907982815"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2087388539700879360",
+              "start": 0,
+              "username": "LuffyLover911"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102385393907982815",
+        "in_reply_to_user_id": "2087388539700879360",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2101048963075871048",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LuffyLover911 ♡"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2101048941789810688",
+            "3_2101048941793951744"
+          ]
+        },
+        "author_id": "2087388539700879360",
+        "conversation_id": "2101048963075871048",
+        "created_at": "2026-09-18T20:41:23.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-18T21:41:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2101048963075871048"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 63,
+              "start": 55,
+              "tag": "slittwt"
+            },
+            {
+              "end": 68,
+              "start": 64,
+              "tag": "sfx"
+            },
+            {
+              "end": 78,
+              "start": 69,
+              "tag": "bloodtwt"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9lAKz76dpF",
+              "end": 102,
+              "expanded_url": "https://x.com/LuffyLover911/status/2101048963075871048/photo/1",
+              "media_key": "16_2101048941789810688",
+              "start": 79,
+              "url": "https://t.co/9lAKz76dpF"
+            },
+            {
+              "display_url": "pic.x.com/9lAKz76dpF",
+              "end": 102,
+              "expanded_url": "https://x.com/LuffyLover911/status/2101048963075871048/photo/1",
+              "media_key": "3_2101048941793951744",
+              "start": 79,
+              "url": "https://t.co/9lAKz76dpF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2101048963075871048",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_2101048941789810688"
+          },
+          {
+            "media_key": "3_2101048941793951744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 754,
+          "like_count": 21,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "Fake blood AI Sfx makeup not real \nElon leave me alone #slittwt #sfx #bloodtwt https://t.co/9lAKz76dpF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T01:32:06.000Z",
+        "description": "AGENDER | AROMANTIC ASEXUAL\nsh/od twt\nfuck away chinks\n\n████████████████████\njoined 14/7/26 (3rd acc\nother acc\n@kuukiwfn\n@kuuki_official",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 120,
+                "start": 111,
+                "username": "kuukiwfn"
+              },
+              {
+                "end": 136,
+                "start": 121,
+                "username": "kuuki_official"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "docs.google.com/document/d/1FM…",
+                "end": 23,
+                "expanded_url": "https://docs.google.com/document/d/1FMRotPYPSMUIeuEaDj51WUvHujsgwOGK_BWt9BM0Y2c/edit?usp=drivesdk",
+                "start": 0,
+                "url": "https://t.co/oxrasf9ejn"
+              }
+            ]
+          }
+        },
+        "id": "2076841557802864640",
+        "is_identity_verified": true,
+        "location": "✟ インタネット ✟",
+        "most_recent_tweet_id": "2102385393907982815",
+        "name": "𝕜𝕦𝕦𝕜𝕚",
+        "pinned_tweet_id": "2091601531577696651",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2076841557802864640/1783992817",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076842236499873793/hNvJPGAo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 634,
+          "following_count": 612,
+          "like_count": 21353,
+          "listed_count": 1,
+          "media_count": 822,
+          "tweet_count": 4221
+        },
+        "url": "https://t.co/oxrasf9ejn",
+        "username": "kuukiwtf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-12T04:00:48.000Z",
+        "description": "21 |  any pronoms | ex @user84616842",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 36,
+                "start": 23,
+                "username": "user84616842"
+              }
+            ]
+          }
+        },
+        "id": "2087388539700879360",
+        "is_identity_verified": false,
+        "location": "Shtwt , vent account ",
+        "most_recent_tweet_id": "2102383374098726960",
+        "name": "Nu2",
+        "pinned_tweet_id": "2101048963075871048",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2087388539700879360/1789870845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092061583052623872/Awona7G6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 29,
+          "like_count": 1947,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 244
+        },
+        "url": "",
+        "username": "LuffyLover911",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

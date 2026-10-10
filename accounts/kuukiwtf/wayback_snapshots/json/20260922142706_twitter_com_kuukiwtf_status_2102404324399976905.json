@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2102404313356374017"
+      ]
+    },
+    "author_id": "2076841557802864640",
+    "conversation_id": "2102404324399976905",
+    "created_at": "2026-09-22T14:27:06.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-22T15:27:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2102404324399976905"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/y5qC3Q1UEY",
+          "end": 33,
+          "expanded_url": "https://x.com/kuukiwtf/status/2102404324399976905/photo/1",
+          "media_key": "3_2102404313356374017",
+          "start": 10,
+          "url": "https://t.co/y5qC3Q1UEY"
+        },
+        {
+          "display_url": "x.com/NuttiMcFrutti/…",
+          "end": 57,
+          "expanded_url": "https://twitter.com/NuttiMcFrutti/status/2102375711281672557",
+          "start": 34,
+          "url": "https://t.co/CEOSwEg8iD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2102404324399976905",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2102404313356374017"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2102375711281672557",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "I am fumo https://t.co/y5qC3Q1UEY https://t.co/CEOSwEg8iD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1198,
+        "media_key": "3_2102404313356374017",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HS09lX_bEAEuLxk.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2102404313356374017"
+          ]
+        },
+        "author_id": "2076841557802864640",
+        "conversation_id": "2102404324399976905",
+        "created_at": "2026-09-22T14:27:06.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-22T15:27:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2102404324399976905"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/y5qC3Q1UEY",
+              "end": 33,
+              "expanded_url": "https://x.com/kuukiwtf/status/2102404324399976905/photo/1",
+              "media_key": "3_2102404313356374017",
+              "start": 10,
+              "url": "https://t.co/y5qC3Q1UEY"
+            },
+            {
+              "display_url": "x.com/NuttiMcFrutti/…",
+              "end": 57,
+              "expanded_url": "https://twitter.com/NuttiMcFrutti/status/2102375711281672557",
+              "start": 34,
+              "url": "https://t.co/CEOSwEg8iD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102404324399976905",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2102404313356374017"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102375711281672557",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "I am fumo https://t.co/y5qC3Q1UEY https://t.co/CEOSwEg8iD"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1684115943100645378",
+        "conversation_id": "2102375711281672557",
+        "created_at": "2026-09-22T12:33:24.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-22T13:33:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2102375711281672557"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Fuxsist/status…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/Fuxsist/status/2102360273902276817",
+              "start": 10,
+              "url": "https://t.co/WahpeSDN2P"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102375711281672557",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 207,
+          "like_count": 18,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102360273902276817",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "I am fumo https://t.co/WahpeSDN2P"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T01:32:06.000Z",
+        "description": "AGENDER | AROMANTIC ASEXUAL\nsh/od twt\nfuck away chinks\n\n████████████████████\njoined 14/7/26 (3rd acc\nother acc\n@kuukiwfn\n@kuuki_official",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 120,
+                "start": 111,
+                "username": "kuukiwfn"
+              },
+              {
+                "end": 136,
+                "start": 121,
+                "username": "kuuki_official"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "docs.google.com/document/d/1FM…",
+                "end": 23,
+                "expanded_url": "https://docs.google.com/document/d/1FMRotPYPSMUIeuEaDj51WUvHujsgwOGK_BWt9BM0Y2c/edit?usp=drivesdk",
+                "start": 0,
+                "url": "https://t.co/oxrasf9ejn"
+              }
+            ]
+          }
+        },
+        "id": "2076841557802864640",
+        "is_identity_verified": true,
+        "location": "✟ インタネット ✟",
+        "most_recent_tweet_id": "2102404324399976905",
+        "name": "𝕜𝕦𝕦𝕜𝕚",
+        "pinned_tweet_id": "2091601531577696651",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2076841557802864640/1783992817",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076842236499873793/hNvJPGAo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 639,
+          "following_count": 614,
+          "like_count": 21425,
+          "listed_count": 1,
+          "media_count": 830,
+          "tweet_count": 4241
+        },
+        "url": "https://t.co/oxrasf9ejn",
+        "username": "kuukiwtf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-26T08:18:41.000Z",
+        "description": "Hoppean/ 21M/ 🇩🇪🇦🇹/ fumo ᗜ‿ᗜ fumo/ daily fwogs",
+        "id": "1684115943100645378",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2102382557283123501",
+        "name": "Nutti △",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684115943100645378/1752427944",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072197358306099201/0ZF63Ir8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1263,
+          "following_count": 1862,
+          "like_count": 106212,
+          "listed_count": 8,
+          "media_count": 9949,
+          "tweet_count": 22290
+        },
+        "url": "",
+        "username": "NuttiMcFrutti",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

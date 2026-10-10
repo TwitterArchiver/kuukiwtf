@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2076841557802864640",
+    "conversation_id": "2102314635399770497",
+    "created_at": "2026-09-22T12:58:26.000Z",
+    "display_text_range": [
+      29,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-22T13:58:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2102382012565017090"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2091114436073603072",
+          "start": 0,
+          "username": "ffelix_spring"
+        },
+        {
+          "end": 28,
+          "id": "1798724969695977472",
+          "start": 15,
+          "username": "overdosewiki"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2102382012565017090",
+    "in_reply_to_user_id": "2091114436073603072",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2102374489917198581",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ffelix_spring @overdosewiki 倒貼十年書"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2076841557802864640",
+        "conversation_id": "2102314635399770497",
+        "created_at": "2026-09-22T12:58:26.000Z",
+        "display_text_range": [
+          29,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-22T13:58:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2102382012565017090"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2091114436073603072",
+              "start": 0,
+              "username": "ffelix_spring"
+            },
+            {
+              "end": 28,
+              "id": "1798724969695977472",
+              "start": 15,
+              "username": "overdosewiki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102382012565017090",
+        "in_reply_to_user_id": "2091114436073603072",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102374489917198581",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ffelix_spring @overdosewiki 倒貼十年書"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2091114436073603072",
+        "conversation_id": "2102314635399770497",
+        "created_at": "2026-09-22T12:28:33.000Z",
+        "display_text_range": [
+          14,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-22T13:28:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2102374489917198581"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1798724969695977472",
+              "start": 0,
+              "username": "overdosewiki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102374489917198581",
+        "in_reply_to_user_id": "1798724969695977472",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102314635399770497",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@overdosewiki 听君一席话"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T01:32:06.000Z",
+        "description": "AGENDER | AROMANTIC ASEXUAL\nsh/od twt\nfuck away chinks\n\n████████████████████\njoined 14/7/26 (3rd acc\nother acc\n@kuukiwfn\n@kuuki_official",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 120,
+                "start": 111,
+                "username": "kuukiwfn"
+              },
+              {
+                "end": 136,
+                "start": 121,
+                "username": "kuuki_official"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "docs.google.com/document/d/1FM…",
+                "end": 23,
+                "expanded_url": "https://docs.google.com/document/d/1FMRotPYPSMUIeuEaDj51WUvHujsgwOGK_BWt9BM0Y2c/edit?usp=drivesdk",
+                "start": 0,
+                "url": "https://t.co/oxrasf9ejn"
+              }
+            ]
+          }
+        },
+        "id": "2076841557802864640",
+        "is_identity_verified": true,
+        "location": "✟ インタネット ✟",
+        "most_recent_tweet_id": "2102382012565017090",
+        "name": "𝕜𝕦𝕦𝕜𝕚",
+        "pinned_tweet_id": "2091601531577696651",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2076841557802864640/1783992817",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076842236499873793/hNvJPGAo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 632,
+          "following_count": 610,
+          "like_count": 21344,
+          "listed_count": 1,
+          "media_count": 822,
+          "tweet_count": 4220
+        },
+        "url": "https://t.co/oxrasf9ejn",
+        "username": "kuukiwtf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-22T10:46:54.000Z",
+        "description": "一只，会滥用的動物🩸💊？\n繁簡英日韓都不精通😉\n喜歡各種文化和漂亮的精密機械\n可恨的路邊失敗賭狗",
+        "id": "2091114436073603072",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2102374489917198581",
+        "name": "狐狸阿鬼（幽靈版",
+        "pinned_tweet_id": "2091167283150504279",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2091114436073603072/1789124154",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095026139299536896/OnadKp65_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 182,
+          "following_count": 584,
+          "like_count": 2353,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 1477
+        },
+        "url": "",
+        "username": "ffelix_spring",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-06T14:33:54.000Z",
+        "description": "https://t.co/1UhiZIz90O —— 直属群",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/o_d_wiki",
+                "end": 23,
+                "expanded_url": "http://t.me/o_d_wiki",
+                "start": 0,
+                "url": "https://t.co/1UhiZIz90O"
+              }
+            ]
+          }
+        },
+        "id": "1798724969695977472",
+        "is_identity_verified": false,
+        "location": "但愿世间人无病 何妨架上药生尘",
+        "most_recent_tweet_id": "2102314635399770497",
+        "name": "高原观察团 来自 odw组",
+        "pinned_tweet_id": "2068791279224521011",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1798724969695977472/1780154866",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060745192475643904/XAszfBgv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3659,
+          "following_count": 8,
+          "like_count": 426,
+          "listed_count": 5,
+          "media_count": 125,
+          "tweet_count": 711
+        },
+        "url": "",
+        "username": "overdosewiki",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

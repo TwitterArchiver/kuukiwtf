@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2076841557802864640",
+    "conversation_id": "2102388471427997744",
+    "created_at": "2026-09-22T13:24:06.000Z",
+    "display_text_range": [
+      0,
+      122
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-22T14:24:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2102388471427997744"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2091594612657831936",
+          "start": 3,
+          "username": "mercyforhimxx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2102388471427997744",
+    "lang": "et",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 34
+    },
+    "referenced_tweets": [
+      {
+        "id": "2095869843471765799",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mercyforhimxx: ‧˚꒰🐾୭ ˚. ᵎᵎ\n   ⤫‧₊˚ ┊17y.o ♂ +゛\n\n𓏼 ͜͜✚   ifb selectively ۫ ׅ\n\n   ‧₊˚ ┊DNI under 16 (15 thin ice) づ. ◟マ…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1121,
+        "media_key": "3_2095869835917824001",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HRYGgulWkAEHMFK.jpg",
+        "width": 668
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2095869836043993088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HRYGgvDbwAAJFfb.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2076841557802864640",
+        "conversation_id": "2102388471427997744",
+        "created_at": "2026-09-22T13:24:06.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-22T14:24:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2102388471427997744"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2091594612657831936",
+              "start": 3,
+              "username": "mercyforhimxx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102388471427997744",
+        "lang": "et",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 34
+        },
+        "referenced_tweets": [
+          {
+            "id": "2095869843471765799",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mercyforhimxx: ‧˚꒰🐾୭ ˚. ᵎᵎ\n   ⤫‧₊˚ ┊17y.o ♂ +゛\n\n𓏼 ͜͜✚   ifb selectively ۫ ׅ\n\n   ‧₊˚ ┊DNI under 16 (15 thin ice) づ. ◟マ…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2095869835917824001",
+            "3_2095869836043993088"
+          ]
+        },
+        "author_id": "2091594612657831936",
+        "conversation_id": "2095869843471765799",
+        "created_at": "2026-09-04T13:41:24.000Z",
+        "display_text_range": [
+          0,
+          229
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-04T14:41:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2095869843471765799"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 165,
+              "start": 158,
+              "tag": "bpdtwt"
+            },
+            {
+              "end": 177,
+              "start": 166,
+              "tag": "obslovetwt"
+            },
+            {
+              "end": 187,
+              "start": 178,
+              "tag": "jiraitwt"
+            },
+            {
+              "end": 195,
+              "start": 188,
+              "tag": "subtwt"
+            },
+            {
+              "end": 207,
+              "start": 196,
+              "tag": "bipolartwt"
+            },
+            {
+              "end": 217,
+              "start": 208,
+              "tag": "promotwt"
+            },
+            {
+              "end": 229,
+              "start": 218,
+              "tag": "menheratwt"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/I7coCiewz7",
+              "end": 253,
+              "expanded_url": "https://x.com/mercyforhimxx/status/2095869843471765799/photo/1",
+              "media_key": "3_2095869835917824001",
+              "start": 230,
+              "url": "https://t.co/I7coCiewz7"
+            },
+            {
+              "display_url": "pic.x.com/I7coCiewz7",
+              "end": 253,
+              "expanded_url": "https://x.com/mercyforhimxx/status/2095869843471765799/photo/1",
+              "media_key": "3_2095869836043993088",
+              "start": 230,
+              "url": "https://t.co/I7coCiewz7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2095869843471765799",
+        "lang": "et",
+        "media_metadata": [
+          {
+            "media_key": "3_2095869835917824001"
+          },
+          {
+            "media_key": "3_2095869836043993088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 4892,
+          "like_count": 166,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 34
+        },
+        "reply_settings": "everyone",
+        "text": "‧˚꒰🐾୭ ˚. ᵎᵎ\n   ⤫‧₊˚ ┊17y.o ♂ +゛\n\n𓏼 ͜͜✚   ifb selectively ۫ ׅ\n\n   ‧₊˚ ┊DNI under 16 (15 thin ice) づ. ◟マ\n\n                    𐔌♡ / ↻ to oomf ꒱\n\n   ⌗hashtags ⋮ \n#bpdtwt #obslovetwt #jiraitwt #subtwt #bipolartwt #promotwt #menheratwt https://t.co/I7coCiewz7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T01:32:06.000Z",
+        "description": "AGENDER | AROMANTIC ASEXUAL\nsh/od twt\nfuck away chinks\n\n████████████████████\njoined 14/7/26 (3rd acc\nother acc\n@kuukiwfn\n@kuuki_official",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 120,
+                "start": 111,
+                "username": "kuukiwfn"
+              },
+              {
+                "end": 136,
+                "start": 121,
+                "username": "kuuki_official"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "docs.google.com/document/d/1FM…",
+                "end": 23,
+                "expanded_url": "https://docs.google.com/document/d/1FMRotPYPSMUIeuEaDj51WUvHujsgwOGK_BWt9BM0Y2c/edit?usp=drivesdk",
+                "start": 0,
+                "url": "https://t.co/oxrasf9ejn"
+              }
+            ]
+          }
+        },
+        "id": "2076841557802864640",
+        "is_identity_verified": true,
+        "location": "✟ インタネット ✟",
+        "most_recent_tweet_id": "2102388471427997744",
+        "name": "𝕜𝕦𝕦𝕜𝕚",
+        "pinned_tweet_id": "2091601531577696651",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2076841557802864640/1783992817",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076842236499873793/hNvJPGAo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 639,
+          "following_count": 614,
+          "like_count": 21361,
+          "listed_count": 1,
+          "media_count": 822,
+          "tweet_count": 4224
+        },
+        "url": "https://t.co/oxrasf9ejn",
+        "username": "kuukiwtf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-23T18:33:50.000Z",
+        "description": "7teen♂️#jiraitwt \nalt: @m_25136823 pv: @oonlymercy\nUNDER 16 DNI (15 thin ice)",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 16,
+                "start": 7,
+                "tag": "jiraitwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 34,
+                "start": 23,
+                "username": "m_25136823"
+              },
+              {
+                "end": 50,
+                "start": 39,
+                "username": "oonlymercy"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mercyforhim.straw.page",
+                "end": 23,
+                "expanded_url": "https://mercyforhim.straw.page",
+                "start": 0,
+                "url": "https://t.co/vO1Vxdlj3Q"
+              }
+            ]
+          }
+        },
+        "id": "2091594612657831936",
+        "is_identity_verified": false,
+        "location": "gbmi:14 Ი𐑼 i always come back",
+        "most_recent_tweet_id": "2102387970687062399",
+        "name": "mercyforhim",
+        "pinned_tweet_id": "2095869843471765799",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2091594612657831936/1787916685",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093297039362674688/21hZvrCF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 744,
+          "following_count": 673,
+          "like_count": 3385,
+          "listed_count": 12,
+          "media_count": 175,
+          "tweet_count": 1644
+        },
+        "url": "https://t.co/vO1Vxdlj3Q",
+        "username": "mercyforhimxx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

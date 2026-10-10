@@ -1,0 +1,137 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2076841557802864640",
+    "conversation_id": "2102379718163235176",
+    "created_at": "2026-09-22T12:49:19.000Z",
+    "display_text_range": [
+      0,
+      153
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-22T13:49:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2102379718163235176"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2102379718163235176",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "媽的換了新校長以後\n食堂的盒飯都變少了 以前的半份比現在的兩份都多\n盛飯的人也被換掉了\n🤮🤮🤮🤮\n中午我罵了一下\n準備下次上學繼續罵🤦🏼‍♂️🤦🏼‍♂️\n支那農村人傻逼狗屎垃圾死媽爛爹食堂校長🤮🤮\n臭打工盛飯的支那豬\n我好歹是個學生 你盛飯給我盛好了啊 手一抖還剩半勺 我操你媽 兩口吃完了花我10+cny"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2076841557802864640",
+        "conversation_id": "2102379718163235176",
+        "created_at": "2026-09-22T12:49:19.000Z",
+        "display_text_range": [
+          0,
+          153
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-22T13:49:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2102379718163235176"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2102379718163235176",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "媽的換了新校長以後\n食堂的盒飯都變少了 以前的半份比現在的兩份都多\n盛飯的人也被換掉了\n🤮🤮🤮🤮\n中午我罵了一下\n準備下次上學繼續罵🤦🏼‍♂️🤦🏼‍♂️\n支那農村人傻逼狗屎垃圾死媽爛爹食堂校長🤮🤮\n臭打工盛飯的支那豬\n我好歹是個學生 你盛飯給我盛好了啊 手一抖還剩半勺 我操你媽 兩口吃完了花我10+cny"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T01:32:06.000Z",
+        "description": "AGENDER | AROMANTIC ASEXUAL\nsh/od twt\nfuck away chinks\n\n████████████████████\njoined 14/7/26 (3rd acc\nother acc\n@kuukiwfn\n@kuuki_official",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 120,
+                "start": 111,
+                "username": "kuukiwfn"
+              },
+              {
+                "end": 136,
+                "start": 121,
+                "username": "kuuki_official"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "docs.google.com/document/d/1FM…",
+                "end": 23,
+                "expanded_url": "https://docs.google.com/document/d/1FMRotPYPSMUIeuEaDj51WUvHujsgwOGK_BWt9BM0Y2c/edit?usp=drivesdk",
+                "start": 0,
+                "url": "https://t.co/oxrasf9ejn"
+              }
+            ]
+          }
+        },
+        "id": "2076841557802864640",
+        "is_identity_verified": true,
+        "location": "✟ インタネット ✟",
+        "most_recent_tweet_id": "2102379718163235176",
+        "name": "𝕜𝕦𝕦𝕜𝕚",
+        "pinned_tweet_id": "2091601531577696651",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2076841557802864640/1783992817",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076842236499873793/hNvJPGAo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 632,
+          "following_count": 609,
+          "like_count": 21326,
+          "listed_count": 1,
+          "media_count": 821,
+          "tweet_count": 4218
+        },
+        "url": "https://t.co/oxrasf9ejn",
+        "username": "kuukiwtf",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
